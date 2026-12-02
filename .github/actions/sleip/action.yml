@@ -10,8 +10,8 @@ runs:
     - name: Sleip, checked against its SHA-256
       shell: bash
       env:
-        URL: https://github.com/sephiroth74/sleip-registry/releases/download/sleip-878ee335d1/sleip-aarch64-linux
-        SHA256: c574822a6450973ce10e57e6294806a0f3ad24d6556c8c8dacc1508745a2270f
+        URL: https://github.com/sephiroth74/sleip-registry/releases/download/sleip-c39c6f4cf6/sleip-aarch64-linux
+        SHA256: a22180bb813fbd3d09fe5405796f7d697163aebe7ba7f724e196ec60d0e9203a
       run: |
         mkdir -p "$RUNNER_TEMP/sleip"
         curl --fail --silent --show-error --location --retry 3 "$URL" --output "$RUNNER_TEMP/sleip/sleip"
