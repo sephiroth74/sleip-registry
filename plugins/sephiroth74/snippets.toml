@@ -1,0 +1,6 @@
+repository = "https://github.com/sephiroth74/sleip-snippets"
+
+[[versions]]
+version = "0.1.0"
+tag = "v0.1.0"
+commit = "13a6a1b99a33417b6a5de3aac4062511a9be7cf2"
